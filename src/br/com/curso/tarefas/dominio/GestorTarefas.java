@@ -35,18 +35,6 @@ public class GestorTarefas {
         return quantidade;
     }
 
-    public int contarConcluidas() {
-        int quantidade = 0;
-
-        for (Tarefa tarefa : tarefas) {
-            if (tarefa.estaConcluida()) {
-                quantidade++;
-            }
-        }
-
-        return quantidade;
-    }
-
     public int contarEmAndamento() {
         int quantidade = 0;
 
@@ -64,6 +52,18 @@ public class GestorTarefas {
 
         for (Tarefa tarefa : tarefas) {
             if (tarefa.possuiResponsavel(matricula)) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
+    }
+
+     public int contarConcluidas() {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.estaConcluida()) {
                 quantidade++;
             }
         }
